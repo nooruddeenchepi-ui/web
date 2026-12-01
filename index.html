@@ -50,7 +50,7 @@ section{padding:68px 0}h2{font-size:clamp(26px,3.6vw,38px);margin:0 0 6px;line-h
 .grp .chips{display:grid;gap:8px}.it{background:var(--chip);border-radius:8px;padding:8px 12px}.it b{display:block;font-size:14px;font-weight:500}.it span{display:block;color:var(--mute);font-size:13.5px;line-height:1.5;background:none;padding:0}
 .cab{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
 .cab div{background:var(--card);border:1px solid var(--line);border-top:5px solid #ffce00;border-radius:8px;padding:16px}
-.cab svg{filter:invert(1) hue-rotate(180deg);mix-blend-mode:multiply;width:100%;height:auto;background:#0d0d0d;border-radius:8px;margin-bottom:12px;display:block}.cab b{display:block;margin-bottom:4px}.cab span{color:var(--mute);font-size:14.5px}
+.cab svg{width:100%;height:auto;background:#f2f2f2;border-radius:8px;margin-bottom:12px;display:block}.cab b{display:block;margin-bottom:4px}.cab span{color:var(--mute);font-size:14.5px}
 .alt2{background:#eceef2;border-block:1px solid var(--line)}
 .chain{display:flex;flex-wrap:wrap;gap:8px;counter-reset:c}
 .chain span{background:#ffffff;color:#111;border:1px solid var(--line);padding:5px 12px;border-radius:6px;font-size:13.5px;border-bottom:3px solid #dd0000}
@@ -558,11 +558,12 @@ window.tvSet=tvSet;
 function rtv(){document.getElementById('tvn').innerHTML=P.map(function(p,i){return '<button type="button" class="tvb" role="tab" data-i="'+i+'"><i><svg viewBox="0 0 24 24">'+ICO[i]+'</svg></i><span>'+t(p[0])+'</span></button>'}).join('');
 document.querySelectorAll('#procs .proc').forEach(function(a,i){var h=document.createElement('div');h.className='fact';h.innerHTML='<b>'+({th:'รู้ไหมว่า?',en:'Did you know?',zh:'你知道吗？'})[lang]+'</b><p>'+t(FACT[i])+'</p>';var l=a.querySelector('.lead');l.parentNode.insertBefore(h,l.nextSibling);var r=document.createElement('h4');r.className='rth';r.textContent=t(S.tv3);h.parentNode.insertBefore(r,h.nextSibling)});
 document.getElementById('tvn').onclick=function(e){var b=e.target.closest('.tvb');if(b)tvSet(+b.dataset.i)};tvSet(TV)}
+function invSvg(x){return x.replace(/#([0-9a-fA-F]{6}|[0-9a-fA-F]{3})\b/g,function(m,h){if(h.length===3)h=h[0]+h[0]+h[1]+h[1]+h[2]+h[2];var r=parseInt(h.substr(0,2),16),g=parseInt(h.substr(2,2),16),b=parseInt(h.substr(4,2),16);r=255-r;g=255-g;b=255-b;var c=function(v){return Math.max(0,Math.min(255,Math.round(v)))};var R=c(-.574*r+1.43*g+.144*b),G=c(.426*r+.43*g+.144*b),B=c(.426*r+1.43*g-.856*b);return '#'+[R,G,B].map(function(v){return ('0'+v.toString(16)).slice(-2)}).join('')})}
 function render(){
 document.documentElement.lang=lang==='zh'?'zh-Hans':lang;document.querySelectorAll('#lg button').forEach(function(b){b.classList.toggle('on',b.dataset.l===lang);b.setAttribute('aria-pressed',b.dataset.l===lang)});if(window.tu)window.tu();
 document.querySelectorAll('[data-k]').forEach(function(e){if(S[e.dataset.k])e.innerHTML=t(S[e.dataset.k])});document.getElementById('hm').setAttribute('aria-label',t(S.n0));document.getElementById('hm').title=t(S.n0);var sq=document.getElementById('sq');sq.placeholder=t(S.sq);if(window.sRef)window.sRef();
 document.getElementById('procs').innerHTML=P.map(function(p,i){return '<article class="proc" id="p'+(i+1)+'" data-i="'+i+'"><div class="txt"><h3>'+t(p[0])+'</h3><span class="alt">'+p[0][lang==='en'?0:1]+'</span><p class="lead">'+t(p[1])+'</p>'+p[2].map(function(g){return '<div class="grp"><h4>'+g[0]+'</h4><p>'+t(g[1])+'</p><div class="chips">'+g[2].map(function(x){var e=E[x];return '<div class="it"><b>'+x+'</b><span>'+(e?t(e):'')+'</span></div>'}).join('')+'</div></div>'}).join('')+'</div></article>'}).join('');
-rtv();if(window.rsv)window.rsv();if(window.rbr)window.rbr();if(window.rpj)window.rpj();if(window.ob)window.ob();document.getElementById('cab').innerHTML=C.map(function(c,i){return '<div>'+CV[i]+'<b>'+c[0]+'</b><span>'+t(c[1])+'</span></div>'}).join('');
+rtv();if(window.rsv)window.rsv();if(window.rbr)window.rbr();if(window.rpj)window.rpj();if(window.ob)window.ob();document.getElementById('cab').innerHTML=C.map(function(c,i){return '<div>'+invSvg(CV[i])+'<b>'+c[0]+'</b><span>'+t(c[1])+'</span></div>'}).join('');
 }
 document.getElementById('ch').innerHTML=H.map(function(h){return '<span>'+h+'</span>'}).join('');
 (function(){
