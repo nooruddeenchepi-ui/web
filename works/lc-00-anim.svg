@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+@keyframes hand{0%,15%{transform:translateX(-360px)}28%,58%{transform:translateX(0)}72%,100%{transform:translateX(-360px)}}
+@keyframes ok{0%,24%{opacity:1}25%,74%{opacity:0}75%,100%{opacity:1}}
+@keyframes bad{0%,24%{opacity:0}25%,74%{opacity:1}75%,100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-60}}
+@keyframes belt{to{transform:translateX(-80px)}}
+.hand{animation:hand 10s infinite ease-in-out}.ok{animation:ok 10s infinite steps(1)}.bad{animation:bad 10s infinite steps(1)}
+.fl{stroke-dasharray:18 12;animation:flow 1s linear infinite}.belt{animation:belt 1.2s linear infinite}
+.bm{stroke:#ff3b3b;stroke-width:3;opacity:.55}
+.t{font-size:26px;font-weight:700;fill:#0d2a5c}.s{font-size:19px;fill:#51607d}
+</style>
+<rect width="1400" height="860" fill="#f6f8fc"/>
+<text x="40" y="58" class="t">SAFETY LIGHT CURTAIN · PACKAGING MACHINE</text>
+<text x="40" y="88" class="s">Illustration · hand breaks the beams → safety output OFF → machine stops</text>
+<clipPath id="cv"><rect x="300" y="640" width="460" height="60"/></clipPath>
+<rect x="260" y="640" width="540" height="60" rx="10" fill="#c9d2e3" stroke="#0d2a5c" stroke-width="4"/>
+<g clip-path="url(#cv)"><g class="ok"><g class="belt"><rect x="300" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="380" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="460" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="540" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="620" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="700" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="780" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/></g></g><g class="bad"><rect x="300" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="380" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="460" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="540" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="620" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="700" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/><rect x="780" y="652" width="40" height="36" rx="4" fill="#0d2a5c"/></g></g>
+<g class="ok"><line x1="300" y1="240" x2="760" y2="240" class="bm"/><line x1="300" y1="264" x2="760" y2="264" class="bm"/><line x1="300" y1="288" x2="760" y2="288" class="bm"/><line x1="300" y1="312" x2="760" y2="312" class="bm"/><line x1="300" y1="336" x2="760" y2="336" class="bm"/><line x1="300" y1="360" x2="760" y2="360" class="bm"/><line x1="300" y1="384" x2="760" y2="384" class="bm"/><line x1="300" y1="408" x2="760" y2="408" class="bm"/><line x1="300" y1="432" x2="760" y2="432" class="bm"/><line x1="300" y1="456" x2="760" y2="456" class="bm"/><line x1="300" y1="480" x2="760" y2="480" class="bm"/><line x1="300" y1="504" x2="760" y2="504" class="bm"/><line x1="300" y1="528" x2="760" y2="528" class="bm"/><line x1="300" y1="552" x2="760" y2="552" class="bm"/><line x1="300" y1="576" x2="760" y2="576" class="bm"/><line x1="300" y1="600" x2="760" y2="600" class="bm"/></g>
+<g class="bad"><line x1="300" y1="240" x2="470" y2="240" class="bm"/><line x1="300" y1="264" x2="470" y2="264" class="bm"/><line x1="300" y1="288" x2="470" y2="288" class="bm"/><line x1="300" y1="312" x2="470" y2="312" class="bm"/><line x1="300" y1="336" x2="470" y2="336" class="bm"/><line x1="300" y1="360" x2="470" y2="360" class="bm"/><line x1="300" y1="384" x2="470" y2="384" class="bm"/><line x1="300" y1="408" x2="470" y2="408" class="bm"/><line x1="300" y1="432" x2="470" y2="432" class="bm"/><line x1="300" y1="456" x2="470" y2="456" class="bm"/><line x1="300" y1="480" x2="470" y2="480" class="bm"/><line x1="300" y1="504" x2="470" y2="504" class="bm"/><line x1="300" y1="528" x2="470" y2="528" class="bm"/><line x1="300" y1="552" x2="470" y2="552" class="bm"/><line x1="300" y1="576" x2="470" y2="576" class="bm"/><line x1="300" y1="600" x2="470" y2="600" class="bm"/></g>
+<rect x="268" y="210" width="32" height="440" rx="8" fill="#111"/><rect x="276" y="220" width="16" height="420" fill="#ffce00"/>
+<rect x="760" y="210" width="32" height="440" rx="8" fill="#111"/><rect x="768" y="220" width="16" height="420" fill="#ffce00"/>
+<text x="284" y="196" text-anchor="middle" class="s" font-weight="700">TX</text><text x="776" y="196" text-anchor="middle" class="s" font-weight="700">RX</text>
+<circle cx="776" cy="630" r="8" fill="#16d93a" class="ok"/><circle cx="776" cy="630" r="8" fill="#ff3b3b" class="bad"/>
+<g class="hand"><path d="M-20 420H420q30 0 30 22v6q0 22-30 22H330v18q0 16-16 16H-20Z" fill="#f2c7a5" stroke="#9a6b4f" stroke-width="4"/><rect x="-60" y="400" width="80" height="120" rx="10" fill="#1a1aa6"/></g>
+<path d="M792 430H1010" fill="none" stroke="#16a34a" stroke-width="8"/>
+<g class="ok"><path d="M792 430H1010" fill="none" stroke="#16a34a" stroke-width="8" class="fl"/></g>
+<g class="bad"><path d="M792 430H1010" fill="none" stroke="#e11d1d" stroke-width="8"/></g>
+<rect x="1010" y="350" width="330" height="160" rx="16" fill="#ffce00" stroke="#0d2a5c" stroke-width="5"/>
+<text x="1175" y="395" text-anchor="middle" class="t">SAFETY OUTPUT</text>
+<g class="ok"><rect x="1060" y="420" width="230" height="56" rx="10" fill="#16a34a"/><text x="1175" y="457" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">ON · RUNNING</text></g>
+<g class="bad"><rect x="1060" y="420" width="230" height="56" rx="10" fill="#e11d1d"/><text x="1175" y="457" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">OFF · STOPPED</text></g>
+<g class="bad"><text x="1175" y="580" text-anchor="middle" font-size="22" fill="#0d2a5c">Clear the area, then RESET</text></g>
+<text x="40" y="800" class="s">1) Beams clear: machine runs   2) Any beam broken: output cut instantly   3) Area clear + RESET: restart allowed</text>
+</svg>

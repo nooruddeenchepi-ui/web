@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+@keyframes flow{to{stroke-dashoffset:-80}}@keyframes pkt{0%{transform:translate(0,0);opacity:0}10%,90%{opacity:1}100%{transform:translate(0,-230px);opacity:0}}
+@keyframes bar{0%{transform:scaleY(.15)}100%{transform:scaleY(1)}}
+.fl{stroke-dasharray:30 20;animation:flow 1s linear infinite}
+.t{font-size:26px;font-weight:700;fill:#0d2a5c}.s{font-size:19px;fill:#51607d}
+.b{transform-box:fill-box;transform-origin:bottom;animation:bar 4s ease-out infinite alternate}
+</style>
+<rect width="1400" height="860" fill="#f6f8fc"/>
+<text x="40" y="58" class="t">FLOW METERING ONLINE · DOSING &amp; ENERGY</text>
+<text x="40" y="88" class="s">Illustration · flow meters on each line → PLC / network → dosing control and usage reports</text>
+<path d="M40 640H900" stroke="#c9d2e3" stroke-width="40" stroke-linecap="round"/>
+<path d="M40 640H900" stroke="#4d9bff" stroke-width="18" class="fl"/>
+<g transform="translate(200 0)"><rect x="-55" y="610" width="110" height="60" rx="10" fill="#0d2a5c"/>
+<rect x="-14" y="540" width="28" height="70" fill="#9aa5bd"/><circle cx="0" cy="500" r="52" fill="#fff" stroke="#3d7fc4" stroke-width="10"/>
+<rect x="-34" y="482" width="68" height="34" rx="5" fill="#ffce00"/><text x="0" y="506" text-anchor="middle" font-size="16" font-weight="800" fill="#0d2a5c">1250</text>
+<text x="0" y="712" text-anchor="middle" class="s" font-weight="700">FT-01</text>
+<circle cx="0" cy="440" r="9" fill="#f5a300" style="animation:pkt 2s linear 0s infinite"/></g><g transform="translate(480 0)"><rect x="-55" y="610" width="110" height="60" rx="10" fill="#0d2a5c"/>
+<rect x="-14" y="540" width="28" height="70" fill="#9aa5bd"/><circle cx="0" cy="500" r="52" fill="#fff" stroke="#3d7fc4" stroke-width="10"/>
+<rect x="-34" y="482" width="68" height="34" rx="5" fill="#ffce00"/><text x="0" y="506" text-anchor="middle" font-size="16" font-weight="800" fill="#0d2a5c">860</text>
+<text x="0" y="712" text-anchor="middle" class="s" font-weight="700">FT-02</text>
+<circle cx="0" cy="440" r="9" fill="#f5a300" style="animation:pkt 2s linear 0.6s infinite"/></g><g transform="translate(760 0)"><rect x="-55" y="610" width="110" height="60" rx="10" fill="#0d2a5c"/>
+<rect x="-14" y="540" width="28" height="70" fill="#9aa5bd"/><circle cx="0" cy="500" r="52" fill="#fff" stroke="#3d7fc4" stroke-width="10"/>
+<rect x="-34" y="482" width="68" height="34" rx="5" fill="#ffce00"/><text x="0" y="506" text-anchor="middle" font-size="16" font-weight="800" fill="#0d2a5c">2400</text>
+<text x="0" y="712" text-anchor="middle" class="s" font-weight="700">FT-03</text>
+<circle cx="0" cy="440" r="9" fill="#f5a300" style="animation:pkt 2s linear 1.2s infinite"/></g>
+<path d="M120 200H860" stroke="#0d2a5c" stroke-width="5" stroke-dasharray="10 8"/>
+<path d="M200 430V200M480 430V200M760 430V200" stroke="#0d2a5c" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="380" y="130" width="200" height="60" rx="12" fill="#0d2a5c"/><text x="480" y="168" text-anchor="middle" font-size="20" font-weight="800" fill="#fff">PLC / NETWORK</text>
+<text x="600" y="168" class="s">4–20 mA · HART · EtherNet/IP</text>
+<rect x="960" y="150" width="400" height="470" rx="18" fill="#fff" stroke="#0d2a5c" stroke-width="5"/>
+<text x="985" y="192" class="s" font-weight="700">Usage by line · today</text>
+<rect class="b" style="animation-delay:0.0s" x="1000" y="416" width="46" height="144" rx="6" fill="#1a1aa6"/><text x="1023" y="590" text-anchor="middle" font-size="15" fill="#51607d">FT-01</text><rect class="b" style="animation-delay:0.3s" x="1070" y="464" width="46" height="96" rx="6" fill="#3d7fc4"/><text x="1093" y="590" text-anchor="middle" font-size="15" fill="#51607d">FT-02</text><rect class="b" style="animation-delay:0.6s" x="1140" y="320" width="46" height="240" rx="6" fill="#f5a300"/><text x="1163" y="590" text-anchor="middle" font-size="15" fill="#51607d">FT-03</text><rect class="b" style="animation-delay:0.8999999999999999s" x="1210" y="488" width="46" height="72" rx="6" fill="#16a34a"/><text x="1233" y="590" text-anchor="middle" font-size="15" fill="#51607d">FT-04</text><rect class="b" style="animation-delay:1.2s" x="1280" y="392" width="46" height="168" rx="6" fill="#7c3aed"/><text x="1303" y="590" text-anchor="middle" font-size="15" fill="#51607d">FT-05</text>
+<rect x="985" y="215" width="350" height="44" rx="8" fill="#eef2f8"/><text x="1000" y="244" font-size="18" fill="#0d2a5c">Batch dose: <tspan font-weight="800">250.0 kg ✓</tspan></text>
+<text x="40" y="790" class="s">1) Meters measure flow and totals on every line   2) Signals go online to the PLC and network</text>
+<text x="40" y="822" class="s">3) PLC doses exact amounts per batch   4) Usage logged per line, shift and day for cost &amp; energy reports</text>
+</svg>
