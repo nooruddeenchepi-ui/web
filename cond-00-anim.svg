@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>@keyframes flow{to{stroke-dashoffset:-60}}
+@keyframes c{0%{stroke:#9ed8ff}30%{stroke:#ffd166}60%{stroke:#9ed8ff}100%{stroke:#9ed8ff}}
+@keyframes a{0%,24%{opacity:1}25%,100%{opacity:0}}@keyframes b{0%,24%{opacity:0}25%,55%{opacity:1}56%,100%{opacity:0}}@keyframes d{0%,55%{opacity:0}56%,100%{opacity:1}}
+@keyframes v{0%,24%{transform:rotate(0)}25%,55%{transform:rotate(90deg)}56%,100%{transform:rotate(0)}}
+.t{font-size:26px;font-weight:700;fill:#0d2a5c}.s{font-size:19px;fill:#51607d}</style>
+<rect width="1400" height="860" fill="#f6f8fc"/>
+<text x="40" y="58" class="t">INLINE CONDUCTIVITY · CIP PHASE DETECTION</text>
+<text x="40" y="88" class="s">Illustration · conductivity tells water, detergent and product apart, so the PLC routes each one correctly</text>
+<path d="M60 400H700" stroke="#c9d2e3" stroke-width="44" stroke-linecap="round"/>
+<path d="M60 400H700" stroke-width="22" stroke-dasharray="26 14" style="animation:flow 1s linear infinite,c 9s linear infinite"/>
+<rect x="380" y="300" width="40" height="80" rx="8" fill="#0d2a5c"/><text x="435" y="345" class="s" font-weight="700">CT + TT sensor</text>
+<rect x="320" y="130" width="200" height="120" rx="14" fill="#e7ecf4" stroke="#0d2a5c" stroke-width="4"/>
+<rect x="340" y="150" width="160" height="60" rx="6" fill="#bfe3c4"/>
+<g font-size="24" font-weight="800" fill="#0d2a5c" text-anchor="middle">
+<text x="420" y="190" style="animation:a 9s steps(1) infinite">0.1 mS/cm</text>
+<text x="420" y="190" style="animation:b 9s steps(1) infinite">74.0 mS/cm</text>
+<text x="420" y="190" style="animation:d 9s steps(1) infinite">0.2 mS/cm</text></g>
+<path d="M400 250V300" stroke="#0d2a5c" stroke-width="4"/>
+<circle cx="740" cy="400" r="40" fill="#fff" stroke="#0d2a5c" stroke-width="5"/>
+<g style="transform-box:fill-box;transform-origin:center;animation:v 9s steps(1) infinite"><rect x="736" y="365" width="8" height="70" fill="#0d2a5c"/></g>
+<path d="M780 400H1100" stroke="#c9d2e3" stroke-width="40"/><path d="M740 440V650H1100" fill="none" stroke="#c9d2e3" stroke-width="40"/>
+<rect x="1100" y="330" width="240" height="140" rx="16" fill="#9ed8ff"/><text x="1220" y="408" text-anchor="middle" font-size="22" font-weight="800" fill="#0d2a5c">DRAIN / WATER</text>
+<rect x="1100" y="580" width="240" height="140" rx="16" fill="#ffd166"/><text x="1220" y="658" text-anchor="middle" font-size="22" font-weight="800" fill="#0d2a5c">DETERGENT TANK</text>
+<g font-size="22" font-weight="800"><text x="60" y="560" fill="#1a1aa6" style="animation:a 9s steps(1) infinite">Phase: RINSE WATER → drain</text>
+<text x="60" y="560" fill="#b36b00" style="animation:b 9s steps(1) infinite">Phase: DETERGENT → return to tank</text>
+<text x="60" y="560" fill="#1a1aa6" style="animation:d 9s steps(1) infinite">Phase: FINAL RINSE → drain</text></g>
+<text x="40" y="790" class="s">Accurate phase detection saves detergent, water and time, and proves every clean reached its target concentration.</text>
+</svg>
