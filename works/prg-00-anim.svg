@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+@keyframes flow{to{stroke-dashoffset:-60}}
+@keyframes p0{0%,30%{opacity:1}31%,100%{opacity:0}}@keyframes p1{0%,30%{opacity:0}31%,62%{opacity:1}63%,100%{opacity:0}}@keyframes p2{0%,62%{opacity:0}63%,100%{opacity:1}}
+@keyframes bar{0%{width:0}30%{width:220px}31%,100%{width:220px}}
+@keyframes air{0%{transform:translate(0,0);opacity:0}15%{opacity:.8}100%{transform:translate(260px,-40px);opacity:0}}
+.fl{stroke-dasharray:18 12;animation:flow 1s linear infinite}
+.t{font-size:26px;font-weight:700;fill:#0d2a5c}.s{font-size:19px;fill:#51607d}
+</style>
+<rect width="1400" height="860" fill="#f6f8fc"/>
+<rect x="0" y="0" width="1400" height="860" fill="#ffce00" opacity=".07"/>
+<text x="40" y="58" class="t">PURGED &amp; PRESSURISED ENCLOSURE (Ex p) · LABEL PRINTER</text>
+<text x="40" y="88" class="s">Illustration · clean air purges the box, keeps it above outside pressure, then power is allowed</text>
+<text x="40" y="140" font-size="22" font-weight="800" fill="#e11d1d">⚠ HAZARDOUS AREA · flammable dust / vapour outside</text>
+<path d="M60 420H330" stroke="#1a1aa6" stroke-width="10"/><path d="M60 420H330" stroke="#9ed8ff" stroke-width="6" class="fl"/>
+<text x="60" y="400" class="s" font-weight="700">Clean instrument air</text>
+<rect x="330" y="350" width="170" height="150" rx="14" fill="#c9d2e3" stroke="#0d2a5c" stroke-width="5"/>
+<text x="415" y="410" text-anchor="middle" font-size="20" font-weight="800" fill="#0d2a5c">PURGE</text><text x="415" y="438" text-anchor="middle" font-size="20" font-weight="800" fill="#0d2a5c">CONTROL</text>
+<path d="M500 420H600" stroke="#1a1aa6" stroke-width="10"/><path d="M500 420H600" stroke="#9ed8ff" stroke-width="6" class="fl"/>
+<rect x="600" y="230" width="460" height="400" rx="20" fill="#e7ecf4" stroke="#0d2a5c" stroke-width="7"/>
+<rect x="680" y="320" width="300" height="220" rx="14" fill="#333"/><rect x="700" y="340" width="90" height="120" rx="8" fill="#555"/>
+<circle cx="880" cy="400" r="45" fill="#888"/><circle cx="880" cy="400" r="18" fill="#f5a300"/>
+<text x="830" y="575" text-anchor="middle" class="s" font-weight="700">Label printer inside</text>
+<g fill="#9ed8ff"><circle cx="610" cy="400" r="9" style="animation:air 2s linear 0s infinite"/><circle cx="610" cy="430" r="9" style="animation:air 2s linear 0.5s infinite"/><circle cx="610" cy="460" r="9" style="animation:air 2s linear 1s infinite"/><circle cx="610" cy="380" r="9" style="animation:air 2s linear 1.5s infinite"/></g>
+<path d="M1060 300H1130" stroke="#0d2a5c" stroke-width="6"/><text x="1140" y="308" class="s">vent (purge out)</text>
+<rect x="1100" y="380" width="260" height="250" rx="16" fill="#0d2a5c"/>
+<text x="1120" y="415" font-size="18" fill="#9aa5bd" font-weight="700">PURGE STATUS</text>
+<rect x="1120" y="440" width="220" height="22" rx="11" fill="#33456b"/><rect x="1120" y="440" height="22" rx="11" fill="#4d9bff" style="animation:bar 9s linear infinite"/>
+<g style="animation:p0 9s steps(1) infinite"><text x="1230" y="510" text-anchor="middle" font-size="24" font-weight="800" fill="#ffce00">PURGING…</text><text x="1230" y="560" text-anchor="middle" font-size="18" fill="#fff">printer power OFF</text></g>
+<g style="animation:p1 9s steps(1) infinite"><text x="1230" y="510" text-anchor="middle" font-size="24" font-weight="800" fill="#16d93a">PRESSURE OK</text><text x="1230" y="560" text-anchor="middle" font-size="18" fill="#fff">power ENABLED</text></g>
+<g style="animation:p2 9s steps(1) infinite"><text x="1230" y="510" text-anchor="middle" font-size="24" font-weight="800" fill="#16d93a">PRINTING</text><text x="1230" y="560" text-anchor="middle" font-size="18" fill="#fff">pressure held</text></g>
+<text x="40" y="720" class="s">1) Air flushes any flammable gas or dust out of the enclosure   2) Positive pressure keeps the outside atmosphere out</text>
+<text x="40" y="752" class="s">3) Power is enabled only after purging   4) If pressure is lost, the controller alarms or cuts power</text>
+</svg>
