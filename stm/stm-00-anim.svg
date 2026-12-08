@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+@keyframes flow{to{stroke-dashoffset:-60}}
+@keyframes stem{0%{transform:translateY(0)}25%{transform:translateY(34px)}55%{transform:translateY(16px)}75%,100%{transform:translateY(20px)}}
+@keyframes curve{0%{stroke-dashoffset:820}80%,100%{stroke-dashoffset:0}}
+@keyframes heat{0%{fill:#9ed8ff}60%,100%{fill:#ffb36b}}
+@keyframes pv{0%,10%{opacity:1}11%,100%{opacity:0}}@keyframes pv2{0%,10%{opacity:0}11%,44%{opacity:1}45%,100%{opacity:0}}@keyframes pv3{0%,44%{opacity:0}45%,100%{opacity:1}}
+.fl{stroke-dasharray:22 14;animation:flow .9s linear infinite}
+.t{font-size:26px;font-weight:700;fill:#0d2a5c}.s{font-size:19px;fill:#51607d}
+</style>
+<rect width="1400" height="860" fill="#f6f8fc"/>
+<text x="40" y="58" class="t">CLOSED-LOOP STEAM TEMPERATURE CONTROL</text>
+<text x="40" y="88" class="s">Illustration · PT100 measures → positioner PID compares to setpoint → valve opens just enough</text>
+<path d="M40 420H330" stroke="#c9d2e3" stroke-width="34" stroke-linecap="round"/><path d="M40 420H330" stroke="#ffffff" stroke-width="12" class="fl"/>
+<text x="60" y="390" class="s" font-weight="700">STEAM IN</text>
+<path d="M470 420H700" stroke="#c9d2e3" stroke-width="34"/><path d="M470 420H700" stroke="#ffffff" stroke-width="12" class="fl"/>
+<path d="M330 380L400 420L330 460Z M470 380L400 420L470 460Z" fill="#9aa5bd" stroke="#0d2a5c" stroke-width="4"/>
+<g style="animation:stem 8s ease-in-out infinite"><rect x="393" y="250" width="14" height="150" fill="#0d2a5c"/></g>
+<ellipse cx="400" cy="240" rx="90" ry="30" fill="#111"/><rect x="345" y="130" width="110" height="90" rx="12" fill="#111"/>
+<rect x="360" y="145" width="80" height="34" rx="4" fill="#ffffff"/><text x="400" y="169" text-anchor="middle" font-size="16" font-weight="800" fill="#16a34a">PID</text>
+<text x="400" y="118" text-anchor="middle" class="s" font-weight="700">Positioner + valve (fail-safe NC)</text>
+<rect x="700" y="300" width="300" height="300" rx="30" fill="#e7ecf4" stroke="#0d2a5c" stroke-width="6"/>
+<rect x="720" y="380" width="260" height="200" rx="20" style="animation:heat 8s ease-in-out infinite alternate"/>
+<text x="850" y="345" text-anchor="middle" class="s" font-weight="700">Heated process</text>
+<rect x="920" y="420" width="16" height="130" rx="6" fill="#0d2a5c"/><text x="950" y="440" class="s" font-weight="700">PT100</text>
+<path d="M928 420V230H455" fill="none" stroke="#e11d1d" stroke-width="4" stroke-dasharray="10 8"/>
+<text x="640" y="220" class="s" fill="#e11d1d">temperature feedback</text>
+<rect x="1040" y="140" width="320" height="300" rx="16" fill="#fff" stroke="#0d2a5c" stroke-width="5"/>
+<text x="1060" y="178" class="s" font-weight="700">Temperature (°C)</text>
+<path d="M1065 400H1340M1065 400V200" stroke="#9aa5bd" stroke-width="3"/>
+<path d="M1065 250H1340" stroke="#16a34a" stroke-width="3" stroke-dasharray="10 8"/><text x="1335" y="242" text-anchor="end" font-size="15" fill="#16a34a" font-weight="700">SETPOINT</text>
+<path d="M1065 390C1120 380 1150 300 1190 240S1260 255 1290 250 1330 250 1340 250" fill="none" stroke="#1a1aa6" stroke-width="5" stroke-dasharray="820" style="animation:curve 8s ease-out infinite"/>
+<g font-size="22" font-weight="800"><text x="1060" y="490" fill="#0d2a5c">Valve:</text>
+<text x="1140" y="490" fill="#f5a300" style="animation:pv 8s steps(1) infinite">0 %</text>
+<text x="1140" y="490" fill="#f5a300" style="animation:pv2 8s steps(1) infinite">85 %</text>
+<text x="1140" y="490" fill="#16a34a" style="animation:pv3 8s steps(1) infinite">48 % · stable</text></g>
+<text x="40" y="720" class="s">1) PT100 reads the process temperature   2) Positioner PID compares it with the setpoint</text>
+<text x="40" y="752" class="s">3) Valve opens more or less to hold the setpoint   4) Air or power lost: spring closes the valve (fail-safe)</text>
+</svg>
