@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" font-family="Segoe UI,Helvetica,Arial,sans-serif">
+<style>
+@keyframes door{0%,12%{transform:translateX(0)}22%,62%{transform:translateX(-230px)}72%,100%{transform:translateX(0)}}
+@keyframes ok{0%,16%{opacity:1}17%,70%{opacity:0}71%,100%{opacity:1}}
+@keyframes bad{0%,16%{opacity:0}17%,70%{opacity:1}71%,100%{opacity:0}}
+@keyframes rst{0%,78%{opacity:0}79%,84%{opacity:1}85%,100%{opacity:0}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes gear{0%,16%{animation-timing-function:linear}}
+@keyframes flow{to{stroke-dashoffset:-60}}
+.door{animation:door 10s infinite ease-in-out}
+.ok{animation:ok 10s infinite steps(1)}
+.bad{animation:bad 10s infinite steps(1)}
+.rst{animation:rst 10s infinite steps(1)}
+.g{transform-box:fill-box;transform-origin:center;animation:spin 2s linear infinite}
+.fl{stroke-dasharray:18 12;animation:flow 1s linear infinite}
+.t{font-size:26px;font-weight:700;fill:#0d2a5c}.s{font-size:19px;fill:#51607d}
+</style>
+<rect width="1400" height="860" fill="#f6f8fc"/>
+<g stroke="#0d2a5c0d"><path d="M0 40H1400M0 80H1400M0 120H1400M0 160H1400M0 200H1400M0 240H1400M0 280H1400M0 320H1400M0 360H1400M0 400H1400M0 440H1400M0 480H1400M0 520H1400M0 560H1400M0 600H1400M0 640H1400M0 680H1400M0 720H1400M0 760H1400M0 800H1400"/></g>
+<text x="40" y="58" class="t">SAFETY DOOR INTERLOCK</text><text x="40" y="88" class="s">Illustration · door open → safety output OFF → machine stops</text>
+<!-- machine guard -->
+<rect x="60" y="140" width="760" height="460" rx="18" fill="#fff" stroke="#0d2a5c" stroke-width="6"/>
+<text x="80" y="178" class="s" font-weight="700">MACHINE GUARD (top view)</text>
+<!-- machine inside -->
+<g class="ok"><g transform="translate(330 380)"><g class="g"><circle r="90" fill="#dfe5ef" stroke="#0d2a5c" stroke-width="6"/><g fill="#0d2a5c"><rect x="-14" y="-112" width="28" height="30" rx="4"/><rect x="-14" y="82" width="28" height="30" rx="4"/><rect x="82" y="-14" width="30" height="28" rx="4"/><rect x="-112" y="-14" width="30" height="28" rx="4"/></g><circle r="26" fill="#f5a300"/></g></g>
+</g><g class="bad"><g transform="translate(330 380)"><g><circle r="90" fill="#dfe5ef" stroke="#0d2a5c" stroke-width="6"/><g fill="#0d2a5c"><rect x="-14" y="-112" width="28" height="30" rx="4"/><rect x="-14" y="82" width="28" height="30" rx="4"/><rect x="82" y="-14" width="30" height="28" rx="4"/><rect x="-112" y="-14" width="30" height="28" rx="4"/></g><circle r="26" fill="#f5a300"/></g></g>
+</g>
+<!-- stopped overlay on gear -->
+<g class="bad"><circle cx="330" cy="380" r="120" fill="#e11d1d22" stroke="#e11d1d" stroke-width="6" stroke-dasharray="14 10"/><text x="330" y="535" text-anchor="middle" font-size="30" font-weight="800" fill="#e11d1d">STOPPED</text></g>
+<g class="ok"><text x="330" y="535" text-anchor="middle" font-size="30" font-weight="800" fill="#16a34a">RUNNING</text></g>
+<!-- door rail -->
+<rect x="540" y="588" width="300" height="10" fill="#c9d2e3"/>
+<g class="door"><rect x="560" y="580" width="250" height="26" rx="6" fill="#9ec5ff88" stroke="#1a1aa6" stroke-width="4"/><text x="685" y="645" text-anchor="middle" class="s" font-weight="700">GUARD DOOR</text>
+<rect x="770" y="560" width="34" height="22" rx="4" fill="#111"/></g>
+<!-- sensor fixed on frame -->
+<rect x="808" y="556" width="40" height="30" rx="5" fill="#111"/>
+<circle cx="828" cy="548" r="9" fill="#f5a300" class="ok"/><circle cx="828" cy="548" r="9" fill="#555" class="bad"/>
+<text x="828" y="620" text-anchor="middle" class="s" font-weight="700">D40A</text>
+<!-- signal line to controller -->
+<g class="ok"><path d="M848 571H930V300H1010" fill="none" stroke="#16a34a" stroke-width="8" class="fl"/></g>
+<path d="M848 571H930V300H1010" fill="none" stroke="#e11d1d" stroke-width="8" class="bad"/>
+<!-- safety controller -->
+<rect x="1010" y="230" width="330" height="150" rx="16" fill="#ffce00" stroke="#0d2a5c" stroke-width="5"/>
+<text x="1175" y="275" text-anchor="middle" class="t">SAFETY CONTROLLER</text>
+<g class="ok"><rect x="1060" y="300" width="230" height="52" rx="10" fill="#16a34a"/><text x="1175" y="335" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">OUTPUT ON</text></g>
+<g class="bad"><rect x="1060" y="300" width="230" height="52" rx="10" fill="#e11d1d"/><text x="1175" y="335" text-anchor="middle" font-size="24" font-weight="800" fill="#fff">OUTPUT OFF</text></g>
+<!-- to motor -->
+<g class="ok"><path d="M1175 380V470H820" fill="none" stroke="#16a34a" stroke-width="8" class="fl"/></g>
+<path d="M1175 380V470H820" fill="none" stroke="#e11d1d" stroke-width="8" stroke-dasharray="6 14" class="bad"/>
+<text x="1000" y="460" class="s">power to motor / actuators</text>
+<!-- HMI -->
+<rect x="1010" y="520" width="330" height="190" rx="16" fill="#0d2a5c"/>
+<text x="1030" y="555" font-size="18" fill="#9aa5bd" font-weight="700">HMI</text>
+<g class="ok"><text x="1175" y="625" text-anchor="middle" font-size="28" font-weight="800" fill="#16d93a">ALL DOORS CLOSED</text></g>
+<g class="bad"><text x="1175" y="610" text-anchor="middle" font-size="28" font-weight="800" fill="#ff6b6b">DOOR OPEN</text><text x="1175" y="650" text-anchor="middle" font-size="22" fill="#fff">Close door, then press RESET</text></g>
+<g class="rst"><rect x="1100" y="668" width="150" height="34" rx="17" fill="#1a1aa6"/><text x="1175" y="692" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">RESET ✓</text></g>
+<text x="40" y="800" class="s">1) Door closed: sensor ON, machine runs   2) Door opens: output cut instantly   3) Close + RESET: restart allowed</text>
+</svg>
